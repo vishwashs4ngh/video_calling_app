@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # web_rtc
 
 A new Flutter project.
@@ -14,3 +15,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# video_calling_app
+>>>>>>> 6d1cf2624cf8ac7824ed54697e14e4113c09fd8c
